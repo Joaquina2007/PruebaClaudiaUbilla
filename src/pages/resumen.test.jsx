@@ -3,19 +3,12 @@ import { renderToString } from 'react-dom/server';
 
 import ResumenEst from './resumen';
 
-describe('informacion componenr', () =>{
-    it('', () => {
-        const mockCharacters = [
-            {
-                title: "Resumen",
-                description: "Resumen estudiante",
-                modelUrl: "https://github-trending-api.de.a9sapp.eu/repositories"
-            }
-        ]
-        const html = renderToString(<ResumenEst estudiante={mockCharacters} />)
-        expect(html).toContain('Resumen')
-        expect(html).toContain('Resumen estudiante')
-        expect(html).toContain('https://github-trending-api.de.a9sapp.eu/repositories')
+describe('resumen component', () => {
+    it('debe renderizar el resumen del estudiante correctamente', () => {
+        const html = renderToString(<ResumenEst />)
+        expect(html).toContain('Habilidades')
+        expect(html).toContain('Fortalezas')
+        expect(html).toContain('Especialización')
     })
 })
 

@@ -3,19 +3,12 @@ import { renderToString } from 'react-dom/server';
 
 import InformacionEst from './informacion';
 
-describe('informacion componenr', () =>{
-    it('', () => {
-        const mockCharacters = [
-            {
-                title: "Información",
-                description: "Información estudiante",
-                modelUrl: "https://github-trending-api.de.a9sapp.eu/repositories"
-            }
-        ]
-        const html = renderToString(<InformacionEst estudiante={mockCharacters} />)
-        expect(html).toContain('Información')
-        expect(html).toContain('Información estudiant')
-        expect(html).toContain('https://github-trending-api.de.a9sapp.eu/repositories')
+describe('informacion component', () => {
+    it('debe renderizar la información del estudiante correctamente', () => {
+        const html = renderToString(<InformacionEst />)
+        expect(html).toContain('Claudia Ubilla Letelier')
+        expect(html).toContain('Ingenieria Informatica')
+        expect(html).toContain('cl.ubilla@duocuc.cl')
     })
 })
 

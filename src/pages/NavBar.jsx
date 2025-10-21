@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 export default function NavBar() {
     return (
-    <nav className="navbar navbar-expand-lg bg-body-tertiary, container mx-auto">
+    <nav className="navbar navbar-expand-lg bg-body-tertiary container mx-auto">
         <div className="container-fluid">
             <Link className="navbar-brand" to="/">Información</Link>
             <button className="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
