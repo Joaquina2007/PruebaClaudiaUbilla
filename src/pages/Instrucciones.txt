@@ -1,0 +1,20 @@
+Estimados estudiantes:
+Les dejo las indicaciones para que puedan realizar la prueba 2, la creación de su portfolio.
+Portfolio
+Objetivo
+Desarrollar una aplicación en React que funcione como un portafolio personal de desarrollador, permitiendo al estudiante demostrar su dominio en el uso de componentes, props, estados, diseño responsivo y pruebas unitarias con Vitest.
+Requisitos funcionales mínimos
+1. Componente 1
+Debe contener la información básica del estudiante (nombre, carrera, correo u otros datos relevantes).
+2. Componente 2
+Debe mostrar un resumen personal que refleje las habilidades, fortalezas y áreas de especialización del estudiante.
+3. Componente 3
+Debe consumir una API pública que liste los proyectos del estudiante en GitHub:
+URL base: https://api.github.com/users/{usuario}/repos
+En caso de no contar con proyectos públicos, se debe utilizar la API alternativa:
+https://github-trending-api.de.a9sapp.eu/repositories
+Diseño responsivo
+Implementar Bootstrap para la estructura visual.
+Aplicar correctamente las clases del sistema de grillas (por ejemplo: col-md, col-sm, etc.) para asegurar compatibilidad en distintos tamaños de pantalla.
+Pruebas unitarias (Vitest)
+Crear al menos dos pruebas unitarias por componente, verificando información o comportamientos relevantes del mismo.
